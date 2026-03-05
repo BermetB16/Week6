@@ -1,0 +1,6 @@
+package interface1.exercise10;
+
+public interface Encryptable {
+    String encrypt(String data);
+    String decrypt(String encryptedData);
+}

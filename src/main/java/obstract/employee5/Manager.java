@@ -1,0 +1,25 @@
+package obstract.employee5;
+
+public class Manager extends Employee {
+    private double baseSalary;
+    private double bonus;
+
+    public Manager(String name, double baseSalary, double bonus) {
+        super(name, "Manager");
+        this.baseSalary = baseSalary;
+        this.bonus = bonus;
+    }
+
+    @Override
+    public double calculateSalary() {
+        return baseSalary + bonus;
+    }
+
+    @Override
+    public void displayInfo() {
+        System.out.println("Role: " + role);
+        System.out.println("Name: " + name);
+        System.out.println("Calculated Salary: $" + calculateSalary());
+
+    }
+}
